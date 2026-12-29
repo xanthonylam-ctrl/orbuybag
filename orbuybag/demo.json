@@ -1,0 +1,282 @@
+[
+  {
+    "id": "demo-bag",
+    "category": "bag",
+    "entity": "双褶软皮提包的底角",
+    "aliases": [
+      "软皮提包底角凹陷",
+      "同款双褶包的包形",
+      "Pleated tote corners"
+    ],
+    "topic": "evidence",
+    "title": "两只软皮提包的底角怎么比",
+    "facts": [
+      "两只同款提包并排放着，左边是空的，底角往里收，右边还垫着衬纸。",
+      "先取出衬纸，让两只空包自然立在同一张桌上，再把镜头降到和包底一样高。"
+    ],
+    "advice": "把两只包各转半圈，看凹处是跟着同一个角转过去，还是只在靠窗那一侧显眼。",
+    "limit": "仅凭包角的轮廓变化，无法判断里面的支撑层是否受损。",
+    "queries": [
+      "两只双褶提包是同款，怎么只有左边那只瘪了一角？",
+      "右边那只还塞着纸，也能放在一起比较吗？",
+      "拿掉纸以后还是有阴影，下一张该拍哪边？",
+      "How do I compare the corners of two soft leather totes?",
+      "What if one corner still looks dented after I take the paper out?"
+    ],
+    "sources": [],
+    "en": {
+      "title": "Compare tote corners",
+      "facts": [
+        "Of two matching totes, the empty one on the left has a corner that dips inward, while the one on the right still has paper inside.",
+        "Remove the paper, let both bags stand naturally on the same table and lower the camera to the level of their bases."
+      ],
+      "advice": "Turn both bags halfway around and see whether the dip follows the same corner or simply stands out on the side facing the window.",
+      "limit": "The outline alone cannot tell you whether the inner support is damaged."
+    }
+  },
+  {
+    "id": "demo-shoe",
+    "category": "shoe",
+    "entity": "雾蓝缎面平底鞋的左右色差",
+    "aliases": [
+      "缎面鞋左右深浅",
+      "蓝缎平底鞋对色",
+      "Blue satin flats"
+    ],
+    "topic": "materials",
+    "title": "缎面鞋一深一浅该怎样对色",
+    "facts": [
+      "一双雾蓝缎面鞋摆在窗前，靠窗那只鞋头看起来更浅。",
+      "两只鞋尖朝同一方向，拍一张并排照，再把两只鞋左右互换，保持鞋尖朝向不变，拍第二张。"
+    ],
+    "advice": "如果换过去以后仍是靠窗的位置更浅，把这双鞋移到光线均匀的地方，单独比较左右鞋头的同一块缎面。",
+    "limit": "亮区随位置移动时，不能据此认定某只鞋已经褪色。",
+    "queries": [
+      "蓝色缎面平底鞋拍出来一深一浅，要怎么比？",
+      "左右换位置的时候，两只鞋头要朝哪儿？",
+      "换完还是窗边那只浅，能说是掉色吗？",
+      "How can I check a color difference between two satin flats?",
+      "The shoe by the window always looks lighter. What should I try next?"
+    ],
+    "sources": [],
+    "en": {
+      "title": "Satin in changing light",
+      "facts": [
+        "A pair of mist-blue satin flats sits by a window, with the toe nearer the glass looking paler.",
+        "Photograph both toes pointing in the same direction, then swap the shoes left to right without turning them and take another photo."
+      ],
+      "advice": "If the lighter patch stays by the window, move the pair into even light and compare the same area on each toe.",
+      "limit": "A highlight that moves with the light does not establish fading."
+    }
+  },
+  {
+    "id": "demo-jewelry",
+    "category": "jewelry",
+    "entity": "三穗耳夹的垂链长度",
+    "aliases": [
+      "三穗耳夹长短",
+      "流苏耳夹垂链对比",
+      "Tassel clip-on earrings"
+    ],
+    "topic": "craft",
+    "title": "流苏耳夹一长一短先看悬挂点",
+    "facts": [
+      "一对耳夹各垂下三条细链，展示架右边的夹位比左边高，右侧流苏看起来短了一截。",
+      "把两只耳夹的挂环放在同一水平线上，等垂链自然分开，再比较两侧对应的链尾。"
+    ],
+    "advice": "若只剩中间那条偏短，从侧面看它有没有绕到别的链条后面，别拽着细链量长度。",
+    "limit": "挂点没有对齐的照片，不能用来判断细链是否缺了一节。",
+    "queries": [
+      "这对流苏耳夹右边看着短一点，应该从哪里开始量？",
+      "三条垂链的末端都要排成一条线吗？",
+      "现在只有中间那条短，还要看哪里？",
+      "How can I compare the drops on these tassel earrings?",
+      "Only the middle chain looks short now. Could it be caught behind another one?"
+    ],
+    "sources": [],
+    "en": {
+      "title": "Line up the tassels",
+      "facts": [
+        "Each clip-on earring has three fine chains, but the right clip sits higher on the display, making its tassel look shorter.",
+        "Line up the two hanging loops at the same height, let the chains hang freely and compare each tip with its counterpart on the other earring."
+      ],
+      "advice": "If the middle strand still looks short, leave it hanging and look from the side to see whether it has caught behind another chain.",
+      "limit": "A photo with uneven hanging points cannot establish that a link is missing."
+    }
+  },
+  {
+    "id": "demo-watch",
+    "category": "watch",
+    "entity": "方壳腕表的表耳贴合",
+    "aliases": [
+      "方表上手显长",
+      "表耳和手腕边缘",
+      "Square watch lug fit"
+    ],
+    "topic": "sizing",
+    "title": "方壳腕表戴起来显长怎么看",
+    "facts": [
+      "两只方表的表盘看着差不多大，第二只的表耳更向外伸，表带也在离表壳更远的地方才开始往下弯。",
+      "在同一只手腕的相同位置分别试戴，手腕放松，从正上方看固定表带的表耳是否伸出手腕边缘。"
+    ],
+    "advice": "再从手腕侧面看表带从哪里开始贴住皮肤，别为了消掉空隙把表带多勒紧一格。",
+    "limit": "俯拍能比较覆盖范围，长时间佩戴是否舒服还得试戴。",
+    "queries": [
+      "这两只方表表盘差不多大，为什么第二只上手更显长？",
+      "你说的表耳是表带接到表壳的地方吗？",
+      "从正上方看没超出手腕，侧面还要看什么？",
+      "Why does one square watch wear longer than the other?",
+      "If the lugs fit within my wrist, what should I check from the side?"
+    ],
+    "sources": [],
+    "en": {
+      "title": "How a square watch fits",
+      "facts": [
+        "Two square watches have similar-looking dials, but on the second watch the lugs extend farther out, so the strap turns down farther from the case.",
+        "Try each watch in the same spot on a relaxed wrist and look straight down to see whether the lugs that hold the strap extend past the edges of your wrist."
+      ],
+      "advice": "Check from the side where the strap starts to follow the curve of your wrist, without tightening it an extra notch to close a gap.",
+      "limit": "The overhead view shows coverage, but comfort takes time on the wrist to assess."
+    }
+  },
+  {
+    "id": "demo-apparel",
+    "category": "apparel",
+    "entity": "格纹短外套的翻盖口袋",
+    "aliases": [
+      "短外套口袋对格",
+      "格纹袋盖线条",
+      "Checked jacket pocket flaps"
+    ],
+    "topic": "craft",
+    "title": "格纹外套的袋盖和衣身怎样对线",
+    "facts": [
+      "深棕格纹短外套搭在椅背上，左边袋盖的一条浅色细线和衣身的线错开了。",
+      "把外套平铺，扣好前襟，让左右袋盖自然放下，再沿同一条横线看它在袋盖两端接到哪里。"
+    ],
+    "advice": "若一端仍错开，把整件平铺照和那一端的近照放在一起，近照里留出袋盖外面的一整格，方便对上位置。",
+    "limit": "没有这款外套的设计参照，不能仅凭线条中断判定做工有误。",
+    "queries": [
+      "格纹外套左边口袋好像没对齐，挂着看行吗？",
+      "平铺后从袋盖的哪一条线开始比？",
+      "只有靠衣襟那头偏了一点，怎么拍才说得清？",
+      "How can I check the pattern across a jacket pocket flap?",
+      "What should I include in a close-up if only one end looks off?"
+    ],
+    "sources": [],
+    "en": {
+      "title": "Checks at a pocket flap",
+      "facts": [
+        "A brown checked jacket hangs over a chair, and a pale stripe on its left pocket flap appears to miss the stripe on the jacket.",
+        "Lay the jacket flat, fasten the front and let both flaps settle before you follow one stripe across both ends of each flap."
+      ],
+      "advice": "Pair the full view with a close-up of the offset end, keeping one complete square of the pattern visible beyond the flap.",
+      "limit": "Without a reference for that design, a break in the pattern alone does not establish a sewing fault."
+    }
+  },
+  {
+    "id": "demo-wallet",
+    "category": "wallet",
+    "entity": "双排短钱包的取卡空间",
+    "aliases": [
+      "短钱包卡位露边",
+      "上下排卡槽取卡",
+      "Two-row wallet slots"
+    ],
+    "topic": "design",
+    "title": "短钱包上下排卡位哪个更好取",
+    "facts": [
+      "同一只短钱包，上排能看到一截卡边，下排的卡边几乎贴着袋口。",
+      "用同一张空白样卡，分别轻轻放进空的上下排卡位，遇到阻力就停下。"
+    ],
+    "advice": "每次只放一张，看看拇指和食指能否捏住露出的卡边，再比较取出时需不需要弯卡。",
+    "limit": "单张试放只反映这两个空卡位的手感，不能推算装满后的松紧。",
+    "queries": [
+      "这只短钱包有两排卡槽，哪一排拿卡更顺手？",
+      "可以用同一张空白样卡分别试吗？",
+      "下面只露出一点点卡边，怎么比较好不好拿？",
+      "How can I compare the two rows of slots in this wallet?",
+      "Does trying one blank card tell me how a full wallet will feel?"
+    ],
+    "sources": [],
+    "en": {
+      "title": "Room to grip a card",
+      "facts": [
+        "In a small wallet, the top row leaves a strip of card visible, while the bottom row almost covers the edge.",
+        "Gently try the same blank sample card in each empty slot and stop if it catches."
+      ],
+      "advice": "Use just one card at a time and see whether you can pinch the exposed edge between finger and thumb and slide the card out without bending it.",
+      "limit": "Trying two empty slots cannot tell you how a full wallet will feel."
+    }
+  },
+  {
+    "id": "demo-glasses",
+    "category": "glasses",
+    "entity": "圆框眼镜的可拆遮光夹片",
+    "aliases": [
+      "圆框夹片贴合",
+      "夹片边缘留缝",
+      "Clip-on sunglasses fit"
+    ],
+    "topic": "evidence",
+    "title": "眼镜夹片右边有缝该从哪儿看",
+    "facts": [
+      "一副细圆框眼镜装上遮光夹片后，斜着看右边有一道亮缝，左边看不见。",
+      "保持镜架不动，先从鼻梁正前方看两侧的边线，再分别从左右镜腿一侧观察夹片和镜框的间距。"
+    ],
+    "advice": "如果右侧仍明显翘起，保留能同时看清夹片边沿和固定点的侧面照，交给眼镜店核对，先别掰固定点。",
+    "limit": "单一斜角下的亮缝不足以证明镜框已经变形。",
+    "queries": [
+      "我的圆框眼镜装了太阳夹片，右边怎么像没贴好？",
+      "换到正面以后两边看着一样，还用看侧边吗？",
+      "右边还是翘着，补拍要把哪个位置带进去？",
+      "How can I compare the gaps on each side of my clip-on sunglasses?",
+      "The right edge still lifts. What should I show the optician?"
+    ],
+    "sources": [],
+    "en": {
+      "title": "Check the clip-on gap",
+      "facts": [
+        "From an angle, the slim round frame shows a bright gap behind the clip-on shades on the right side only.",
+        "Keep the frame still, compare the edges from directly in front of the bridge, then look along each temple to check the spacing."
+      ],
+      "advice": "If the right edge still lifts, leave the clip as it is and show an optician a side view with both the rim and the attachment point in focus.",
+      "limit": "One bright gap seen at an angle cannot establish that the frame is bent."
+    }
+  },
+  {
+    "id": "demo-luggage",
+    "category": "luggage",
+    "entity": "四轮硬壳旅行箱的轮子触地",
+    "aliases": [
+      "旅行箱空箱轻晃",
+      "四轮箱触地检查",
+      "Four-wheel suitcase wobble"
+    ],
+    "topic": "care",
+    "title": "四轮旅行箱轻晃先排查地面",
+    "facts": [
+      "一只空的硬壳旅行箱竖在拼接地砖上，轻晃时靠近砖缝的前轮偶尔离地。",
+      "收好拉杆，把空箱移到远离砖缝的平整硬地上，直立放稳，看四个轮子能否同时触地，再原地转半圈比较。"
+    ],
+    "advice": "转向前后如果始终是同一只轮子离地，拍下轮子、轮座和轮子下方的空隙，交给维修人员查看。",
+    "limit": "只看到箱子晃动，无法区分轮座、轮面和箱壳各自的影响。",
+    "queries": [
+      "新拿到的四轮旅行箱放在瓷砖上轻晃，怎么检查？",
+      "转半圈是要看原来的位置，还是跟着那只轮子看？",
+      "换过地面还是同一只轮子离地，要拍哪里给维修店？",
+      "How can I check a hard-shell suitcase that rocks on a tiled floor?",
+      "What should I photograph if the same wheel still lifts after I turn the case?"
+    ],
+    "sources": [],
+    "en": {
+      "title": "A rocking suitcase",
+      "facts": [
+        "An empty hard-shell suitcase rocks on a tiled floor, and a front wheel next to a grout line occasionally lifts.",
+        "Retract the handle, stand the empty case on one flat surface and check all four wheels before and after turning the case halfway around."
+      ],
+      "advice": "Track the same wheel through the turn and, if it still lifts, photograph the wheel, its housing and the gap above the floor for a repair specialist.",
+      "limit": "Rocking alone cannot tell you whether the problem lies in the wheel housing, the tread or the shell."
+    }
+  }
+]

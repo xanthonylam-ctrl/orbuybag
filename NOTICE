@@ -1,0 +1,13 @@
+orbuybag
+Copyright 2026 orbuybag contributors
+
+This distribution contains original software and fictional examples.
+The optional CPU image adapter expects a compatible local SigLIP 2 model.
+The adapter targets the ONNX conversion by onnx-community of Google's
+google/siglip2-base-patch16-224. No third-party model, training dataset
+or image collection is distributed in this package.
+
+The upstream projects and their licenses are independent of this project.
+https://huggingface.co/google/siglip2-base-patch16-224
+https://huggingface.co/onnx-community/siglip2-base-patch16-224-ONNX
+No association or endorsement is implied.
